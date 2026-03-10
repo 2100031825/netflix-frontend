@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #141414;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.netflix-bg {
+  min-height: 100vh;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.72), rgba(0, 0, 0, 0.82)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1950&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.auth-header {
+  position: absolute;
+  top: 22px;
+  left: 28px;
+  z-index: 2;
+}
+
+.netflix-wordmark {
+  color: #e50914;
+  font-weight: 800;
+  font-size: 1.9rem;
+  letter-spacing: 0.08em;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 380px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.78);
+  padding: 28px 24px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.auth-input {
+  width: 100%;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 4px;
+  background: rgba(20, 20, 20, 0.82);
+  padding: 11px 12px;
+  color: #ffffff;
+  font-size: 0.9rem;
+}
+
+.auth-input::placeholder {
+  color: #b0b0b0;
+}
+
+.auth-input:focus {
+  outline: none;
+  border-color: #ffffff;
+}
+
+.auth-btn {
+  width: 100%;
+  border: 0;
+  border-radius: 4px;
+  background: #e50914;
+  padding: 10px 0;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.auth-btn:hover {
+  background: #c80f16;
+}
+
+.auth-btn:disabled {
+  opacity: 0.7;
+}
